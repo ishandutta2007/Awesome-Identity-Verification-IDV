@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Awesome Identity Verification (IDV) Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#131f3a" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+  </g>
+
+  <!-- Animated Biometric Rings (Background Left & Right) -->
+  <g fill="none" stroke="#38bdf8" opacity="0.2">
+    <circle cx="130" cy="150" r="65" stroke-width="1.5" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 130 150" to="360 130 150" dur="18s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="130" cy="150" r="90" stroke-width="1" stroke-dasharray="4 8">
+      <animateTransform attributeName="transform" type="rotate" from="360 130 150" to="0 130 150" dur="24s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1070" cy="150" r="65" stroke-width="1.5" stroke-dasharray="10 5">
+      <animateTransform attributeName="transform" type="rotate" from="360 1070 150" to="0 1070 150" dur="20s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1070" cy="150" r="95" stroke-width="1" stroke-dasharray="3 9">
+      <animateTransform attributeName="transform" type="rotate" from="0 1070 150" to="360 1070 150" dur="28s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Animated Horizontal Scan Beam (Background) -->
+  <rect x="0" y="0" width="1200" height="40" fill="url(#scanGrad)" opacity="0.55">
+    <animate attributeName="y" values="-40;300;-40" dur="6s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Animated Floating Pills (Background Corners) -->
+  <g opacity="0.35">
+    <rect x="65" y="42" width="110" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-width="1">
+      <animate attributeName="y" values="42;36;42" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="120" y="59" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600">
+      KYC / KYB
+      <animate attributeName="y" values="59;53;59" dur="4.5s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="1020" y="45" width="115" height="26" rx="13" fill="#1e293b" stroke="#34d399" stroke-width="1">
+      <animate attributeName="y" values="45;51;45" dur="5s" repeatCount="indefinite" />
+    </rect>
+    <text x="1077" y="62" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600">
+      LIVENESS AI
+      <animate attributeName="y" values="62;68;62" dur="5s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="75" y="228" width="115" height="26" rx="13" fill="#1e293b" stroke="#818cf8" stroke-width="1">
+      <animate attributeName="y" values="228;234;228" dur="4.8s" repeatCount="indefinite" />
+    </rect>
+    <text x="132" y="245" text-anchor="middle" fill="#a5b4fc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600">
+      OCR &amp; MRZ
+      <animate attributeName="y" values="245;251;245" dur="4.8s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="1015" y="228" width="120" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-width="1">
+      <animate attributeName="y" values="228;222;228" dur="5.2s" repeatCount="indefinite" />
+    </rect>
+    <text x="1075" y="245" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600">
+      AML SCREENING
+      <animate attributeName="y" values="245;239;245" dur="5.2s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, unobstructed) -->
+  <g>
+    <rect x="220" y="72" width="760" height="156" rx="14" fill="#070b19" fill-opacity="0.78" stroke="url(#accentGrad)" stroke-width="1.5" />
+    <text x="600" y="136" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="0.5" filter="url(#glow)">
+      Awesome Identity Verification (IDV)
+    </text>
+    <line x1="370" y1="156" x2="830" y2="156" stroke="url(#accentGrad)" stroke-width="2.5" stroke-linecap="round" />
+    <text x="600" y="190" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">
+      Curated SaaS Platforms &amp; Open-Source Projects for KYC, Biometrics, OCR &amp; AML
+    </text>
+  </g>
+</svg>
