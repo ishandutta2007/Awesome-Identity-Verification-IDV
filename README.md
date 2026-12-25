@@ -69,40 +69,40 @@ The global Identity Verification (IDV) market is estimated at **$15.5 billion to
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[PaddleOCR (`PaddlePaddle/PaddleOCR`)](https://github.com/PaddlePaddle/PaddleOCR)** <a href="https://github.com/PaddlePaddle/PaddleOCR/stargazers"><img src="https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white" alt="GitHub stars"></a>  
+- **[PaddleOCR (`PaddlePaddle/PaddleOCR`)](https://github.com/PaddlePaddle/PaddleOCR)** <a href="https://github.com/PaddlePaddle/PaddleOCR/stargazers"><img src="https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache-2.0 multilingual OCR and document layout parsing toolkit widely used in self-hosted KYC pipelines to extract structured fields from driver's licenses, passports, and utility bills.
 
-- **[face_recognition (`ageitgey/face_recognition`)](https://github.com/ageitgey/face_recognition)** <a href="https://github.com/ageitgey/face_recognition/stargazers"><img src="https://img.shields.io/github/stars/ageitgey/face_recognition?style=social&color=white" alt="GitHub stars"></a>  
+- **[face_recognition (`ageitgey/face_recognition`)](https://github.com/ageitgey/face_recognition)** <a href="https://github.com/ageitgey/face_recognition/stargazers"><img src="https://img.shields.io/github/stars/ageitgey/face_recognition?style=social&color=white" alt="GitHub_Stars"></a>  
   MIT-licensed Python and CLI library built on `dlib`'s deep learning face recognition model for straightforward selfie-to-ID facial comparison and matching.
 
-- **[InsightFace (`deepinsight/insightface`)](https://github.com/deepinsight/insightface)** <a href="https://github.com/deepinsight/insightface/stargazers"><img src="https://img.shields.io/github/stars/deepinsight/insightface?style=social&color=white" alt="GitHub stars"></a>  
+- **[InsightFace (`deepinsight/insightface`)](https://github.com/deepinsight/insightface)** <a href="https://github.com/deepinsight/insightface/stargazers"><img src="https://img.shields.io/github/stars/deepinsight/insightface?style=social&color=white" alt="GitHub_Stars"></a>  
   MIT-licensed state-of-the-art 2D and 3D deep face analysis library (`ArcFace`, `RetinaFace`, `SCRFD`) powering self-hosted selfie-to-ID facial matching and biometric verification pipelines.
 
-- **[DeepFace (`serengil/deepface`)](https://github.com/serengil/deepface)** <a href="https://github.com/serengil/deepface/stargazers"><img src="https://img.shields.io/github/stars/serengil/deepface?style=social&color=white" alt="GitHub stars"></a>  
+- **[DeepFace (`serengil/deepface`)](https://github.com/serengil/deepface)** <a href="https://github.com/serengil/deepface/stargazers"><img src="https://img.shields.io/github/stars/serengil/deepface?style=social&color=white" alt="GitHub_Stars"></a>  
   MIT-licensed lightweight Python face recognition and facial attribute analysis framework wrapping `ArcFace`, `Facenet512`, `VGG-Face`, and anti-spoofing liveness detectors behind a REST API.
 
-- **[CompreFace (`exadel-inc/CompreFace`)](https://github.com/exadel-inc/CompreFace/stargazers"><img src="https://img.shields.io/github/stars/exadel-inc/CompreFace?style=social&color=white" alt="GitHub stars"></a>  
+- **[CompreFace (`exadel-inc/CompreFace`)](https://github.com/exadel-inc/CompreFace/stargazers"><img src="https://img.shields.io/github/stars/exadel-inc/CompreFace?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache-2.0 self-hosted, Docker-based face recognition service offering REST APIs for face detection, verification, and identification without requiring ML expertise.
 
-- **[DocTR (`mindee/doctr`)](https://github.com/mindee/doctr)** <a href="https://github.com/mindee/doctr/stargazers"><img src="https://img.shields.io/github/stars/mindee/doctr?style=social&color=white" alt="GitHub stars"></a>  
+- **[DocTR (`mindee/doctr`)](https://github.com/mindee/doctr)** <a href="https://github.com/mindee/doctr/stargazers"><img src="https://img.shields.io/github/stars/mindee/doctr?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache-2.0 end-to-end Document Text Recognition library by Mindee built on PyTorch and TensorFlow for high-accuracy identity card and KYC document OCR.
 
-- **[FaceNet-PyTorch (`timesler/facenet-pytorch`)](https://github.com/timesler/facenet-pytorch)** <a href="https://github.com/timesler/facenet-pytorch/stargazers"><img src="https://img.shields.io/github/stars/timesler/facenet-pytorch?style=social&color=white" alt="GitHub stars"></a>  
+- **[FaceNet-PyTorch (`timesler/facenet-pytorch`)](https://github.com/timesler/facenet-pytorch)** <a href="https://github.com/timesler/facenet-pytorch/stargazers"><img src="https://img.shields.io/github/stars/timesler/facenet-pytorch?style=social&color=white" alt="GitHub_Stars"></a>  
   MIT-licensed PyTorch implementation of MTCNN face detection and InceptionResnetV1 embeddings for building custom selfie-to-ID similarity scoring services.
 
-- **[Silent-Face-Anti-Spoofing (`minivision-ai/Silent-Face-Anti-Spoofing`)](https://github.com/minivision-ai/Silent-Face-Anti-Spoofing)** <a href="https://github.com/minivision-ai/Silent-Face-Anti-Spoofing/stargazers"><img src="https://img.shields.io/github/stars/minivision-ai/Silent-Face-Anti-Spoofing?style=social&color=white" alt="GitHub stars"></a>  
+- **[Silent-Face-Anti-Spoofing (`minivision-ai/Silent-Face-Anti-Spoofing`)](https://github.com/minivision-ai/Silent-Face-Anti-Spoofing)** <a href="https://github.com/minivision-ai/Silent-Face-Anti-Spoofing/stargazers"><img src="https://img.shields.io/github/stars/minivision-ai/Silent-Face-Anti-Spoofing?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache-2.0 passive face liveness detection models defending biometric onboarding against printed photos, screen replays, and 3D mask spoofing attacks.
 
-- **[PassportEye (`konstantint/PassportEye`)](https://github.com/konstantint/PassportEye)** <a href="https://github.com/konstantint/PassportEye/stargazers"><img src="https://img.shields.io/github/stars/konstantint/PassportEye?style=social&color=white" alt="GitHub stars"></a>  
+- **[PassportEye (`konstantint/PassportEye`)](https://github.com/konstantint/PassportEye)** <a href="https://github.com/konstantint/PassportEye/stargazers"><img src="https://img.shields.io/github/stars/konstantint/PassportEye?style=social&color=white" alt="GitHub_Stars"></a>  
   MIT-licensed Python library and CLI extracting and checksum-validating ICAO 9303 Machine Readable Zones (MRZ) from passports, national IDs, and visas.
 
-- **[Credo (`openwallet-foundation/credo-ts`)](https://github.com/openwallet-foundation/credo-ts)** <a href="https://github.com/openwallet-foundation/credo-ts/stargazers"><img src="https://img.shields.io/github/stars/openwallet-foundation/credo-ts?style=social&color=white" alt="GitHub stars"></a>  
+- **[Credo (`openwallet-foundation/credo-ts`)](https://github.com/openwallet-foundation/credo-ts)** <a href="https://github.com/openwallet-foundation/credo-ts/stargazers"><img src="https://img.shields.io/github/stars/openwallet-foundation/credo-ts?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache-2.0 TypeScript framework (formerly Aries Framework JavaScript) for building decentralized self-sovereign identity (SSI) agents, digital wallets, and verifiable credential issuers.
 
-- **[walt.id (`walt-id/waltid-identity`)](https://github.com/walt-id/waltid-identity)** <a href="https://github.com/walt-id/waltid-identity/stargazers"><img src="https://img.shields.io/github/stars/walt-id/waltid-identity?style=social&color=white" alt="GitHub stars"></a>  
+- **[walt.id (`walt-id/waltid-identity`)](https://github.com/walt-id/waltid-identity)** <a href="https://github.com/walt-id/waltid-identity/stargazers"><img src="https://img.shields.io/github/stars/walt-id/waltid-identity?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache-2.0 all-in-one open-source identity, wallet, and verifiable credentials infrastructure supporting OpenID4VC, eIDAS 2.0, and W3C Verifiable Credentials.
 
-- **[OpenSanctions & Yente (`opensanctions/yente`)](https://github.com/opensanctions/yente)** <a href="https://github.com/opensanctions/yente/stargazers"><img src="https://img.shields.io/github/stars/opensanctions/yente?style=social&color=white" alt="GitHub stars"></a>  
+- **[OpenSanctions & Yente (`opensanctions/yente`)](https://github.com/opensanctions/yente)** <a href="https://github.com/opensanctions/yente/stargazers"><img src="https://img.shields.io/github/stars/opensanctions/yente?style=social&color=white" alt="GitHub_Stars"></a>  
   MIT-licensed self-hosted AML/KYC entity-matching API screening users and companies against global sanctions lists (OFAC, EU, UN), Politically Exposed Persons (PEPs), and criminal watchlists.
 
 
